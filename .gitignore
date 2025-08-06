@@ -1,0 +1,32 @@
+# Ignore virtual environment
+venv/
+
+# Ignore model files
+*.pth
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore pycache
+__pycache__/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore datasets (CSV, Excel, images, etc.)
+*.csv
+*.xls
+*.xlsx
+*.json
+*.zip
+*.tar.gz
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tif
+*.tiff
+datasets/
+data/

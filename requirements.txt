@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision>=0.15.0
+matplotlib
+numpy
+pandas
+opencv-python
+tqdm
+jupyter
+Pillow
+seaborn 
+scikit-learn==1.6.1 
+imbalanced-learn==0.13.0
